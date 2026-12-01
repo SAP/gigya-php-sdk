@@ -86,7 +86,7 @@ class GSArray
         if ($obj === null)
             throw new Exception(GSArray::NO_INDEX_EX . $inx);
         if (is_bool($obj)) {
-            return (Boolean)$obj;
+            return (bool)$obj;
         } else {
             $val = strtolower(strval($obj));
             return $val == "true" || $val == "1";
